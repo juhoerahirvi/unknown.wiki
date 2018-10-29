@@ -1,0 +1,6 @@
+-Mikä?
+-mikä idea?
+-Miksi?
+-Kenelle?
+-julkaisupäivä?
+-hinta?
