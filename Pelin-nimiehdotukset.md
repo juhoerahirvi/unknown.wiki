@@ -1,0 +1,1 @@
+Wall of trump, throw the leader, sling the wig, smack the fat, Trumpnator, wrecking trump, Make trump fly again, president of destruction, leader of destruction, Trumpult, eject the leader, Bossender2000, 
